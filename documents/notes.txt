@@ -1,0 +1,13 @@
+Project Notes
+
+This chatbot project uses Retrieval Augmented Generation (RAG).
+
+RAG works by retrieving relevant document chunks from a vector database before generating the final answer.
+
+The system uses FAISS as the vector database.
+
+Embeddings are generated using the sentence-transformers model.
+
+The language model used for generating answers is LLaMA 3.1 hosted on Groq.
+
+The backend server is implemented using Flask.

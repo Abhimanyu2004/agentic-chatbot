@@ -1,0 +1,117 @@
+body{
+margin:0;
+font-family:"Segoe UI", sans-serif;
+background:#eef1f7;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+/* outer wrapper */
+.app{
+display:flex;
+justify-content:center;
+align-items:center;
+width:100%;
+}
+
+/* chat container */
+.chat-container{
+width:420px;
+height:560px;
+background:white;
+border-radius:14px;
+box-shadow:0 20px 40px rgba(0,0,0,0.15);
+display:flex;
+flex-direction:column;
+overflow:hidden;
+}
+
+/* header */
+.header{
+background:#4a6cf7;
+color:white;
+padding:14px;
+text-align:center;
+}
+
+.title{
+font-size:16px;
+font-weight:600;
+}
+
+.subtitle{
+font-size:12px;
+opacity:0.8;
+}
+
+/* chat area */
+.chat-box{
+flex:1;
+padding:16px;
+overflow-y:auto;
+display:flex;
+flex-direction:column;
+gap:10px;
+background:#f9fafc;
+}
+
+/* message bubbles */
+.message{
+padding:10px 14px;
+border-radius:12px;
+max-width:75%;
+font-size:14px;
+line-height:1.4;
+}
+
+.user{
+background:#4a6cf7;
+color:white;
+align-self:flex-end;
+border-bottom-right-radius:4px;
+}
+
+.bot{
+background:#e6ebff;
+color:#333;
+align-self:flex-start;
+border-bottom-left-radius:4px;
+}
+
+/* input */
+.input-area{
+display:flex;
+padding:10px;
+border-top:1px solid #eee;
+background:white;
+}
+
+input{
+flex:1;
+padding:10px;
+border-radius:8px;
+border:1px solid #ddd;
+outline:none;
+font-size:14px;
+}
+
+input:focus{
+border-color:#4a6cf7;
+}
+
+button{
+margin-left:8px;
+padding:10px 14px;
+border:none;
+background:#4a6cf7;
+color:white;
+border-radius:8px;
+cursor:pointer;
+font-size:15px;
+}
+
+button:hover{
+background:#3d5ce0;
+}
